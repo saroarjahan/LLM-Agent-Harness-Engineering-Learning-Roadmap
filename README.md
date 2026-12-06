@@ -19,7 +19,7 @@
 | 1 | [Claude Platform 101](https://anthropic.skilljar.com/) | LLM APIs, tool calling, agent loops and context management | ⬜ | — |
 | 2 | [Agentic AI – Andrew Ng](https://www.deeplearning.ai/courses/agentic-ai/) | Reflection, planning, tool use and multi-agent systems | ⬜ | — |
 | 3 | [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/) | Agent fundamentals, tools and frameworks | ⬜ | — |
-| 4 | [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) | Agents, handoffs, tools, guardrails and orchestration | [x] | — |
+| 4 | [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) | Agents, handoffs, tools, guardrails and orchestration | ⬜ | — |
 
 ## B. Modern Agent Harness Engineering
 
