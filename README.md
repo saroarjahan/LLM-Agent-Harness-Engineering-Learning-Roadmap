@@ -14,49 +14,70 @@
 
 ## A. Agentic AI & Agent Fundamentals
 
-| # | Course / Resource | Learning objectives | Status | Completion date |
-|---|---|---|---|---|
-| 1 | [Claude Platform 101](https://anthropic.skilljar.com/) | LLM APIs, tool calling, agent loops and context management | ⬜ | — |
-| 2 | [Agentic AI – Andrew Ng](https://www.deeplearning.ai/courses/agentic-ai/) | Reflection, planning, tool use and multi-agent systems | ⬜ | — |
-| 3 | [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/) | Agent fundamentals, tools and frameworks | ⬜ | — |
-| 4 | [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) | Agents, handoffs, tools, guardrails and orchestration | ⬜ | — |
+| # | Course / Resource | Learning objectives | Status | Completion date | Personal Comments |
+|---|---|---|---|---|---|
+| 1 | [Claude Platform 101](https://anthropic.skilljar.com/) | LLM APIs, tool calling, agent loops and context management | ⬜ | — | — |
+| 2 | [Agentic AI – Andrew Ng](https://www.deeplearning.ai/courses/agentic-ai/) | Reflection, planning, tool use and multi-agent systems | ⬜ | — | — |
+| 3 | [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/) | Agent fundamentals, tools and frameworks | ⬜ | — | — |
+| 4 | [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) | Agents, handoffs, tools, guardrails and orchestration | ⬜ | — | — |
 
 ## B. Modern Agent Harness Engineering
 
-| # | Course / Resource | Learning objectives | Status | Completion date |
-|---|---|---|---|---|
-| 5 | [AWS Strands Agents](https://strandsagents.com/) | Agent loops, tools, hooks, state and multi-agent orchestration | ⬜ | — |
-| 6 | [LangChain Academy](https://academy.langchain.com/) | LangGraph, state management and workflows | ⬜ | — |
-| 7 | [LangGraph Documentation](https://docs.langchain.com/oss/python/langgraph/overview) | Graph execution, checkpoints, routing and human-in-the-loop | ⬜ | — |
-| 8 | [Deep Agents](https://github.com/langchain-ai/deepagents) | Planning, subagents and context management | ⬜ | — |
-| 9 | Agent Harness Engineering – Practical Study | Execution loops, context engineering, tool management and reliability | ⬜ | — |
+| # | Course / Resource | Learning objectives | Status | Completion date | Personal Comments |
+|---|---|---|---|---|---|
+| 5 | [AWS Strands Agents](https://strandsagents.com/) | Agent loops, tools, hooks, state and multi-agent orchestration | ⬜ | — | — |
+| 6 | [LangChain Academy](https://academy.langchain.com/) | LangGraph, state management and workflows | ⬜ | — | — |
+| 7 | [LangGraph Documentation](https://docs.langchain.com/oss/python/langgraph/overview) | Graph execution, checkpoints, routing and human-in-the-loop | ⬜ | — | — |
+| 8 | [Deep Agents](https://github.com/langchain-ai/deepagents) | Planning, subagents and context management | ⬜ | — | — |
+| 9 | Agent Harness Engineering – Practical Study | Execution loops, context engineering, tool management and reliability | ⬜ | — | — |
 
 ## C. Retrieval-Augmented Generation (RAG)
 
-| # | Course / Resource | Learning objectives | Status | Completion date |
-|---|---|---|---|---|
-| 10 | [RAG – DeepLearning.AI](https://www.deeplearning.ai/short-courses/retrieval-augmented-generation-rag/) | RAG architecture, embeddings, indexing and retrieval | ⬜ | — |
-| 11 | [LangChain – Chat With Your Data](https://www.deeplearning.ai/short-courses/langchain-chat-with-your-data/) | Document loading, chunking and vector databases | ⬜ | — |
-| 12 | [Advanced RAG](https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/) | Hybrid search, reranking and retrieval evaluation | ⬜ | — |
+| # | Course / Resource | Learning objectives | Status | Completion date | Personal Comments |
+|---|---|---|---|---|---|
+| 10 | [RAG – DeepLearning.AI](https://www.deeplearning.ai/short-courses/retrieval-augmented-generation-rag/) | RAG architecture, embeddings, indexing and retrieval | ⬜ | — | — |
+| 11 | [LangChain – Chat With Your Data](https://www.deeplearning.ai/short-courses/langchain-chat-with-your-data/) | Document loading, chunking and vector databases | ⬜ | — | — |
+| 12 | [Advanced RAG](https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/) | Hybrid search, reranking and retrieval evaluation | ⬜ | — | — |
 
 ## D. MCP & Tool Integration
 
-| # | Course / Resource | Learning objectives | Status | Completion date |
-|---|---|---|---|---|
-| 13 | [Model Context Protocol](https://modelcontextprotocol.io/) | MCP clients, servers, tools and resources | ⬜ | — |
-| 14 | [Claude Agent SDK](https://docs.anthropic.com/en/docs/claude-code/sdk) | Agent execution, tools, permissions and subagents | ⬜ | — |
+| # | Course / Resource | Learning objectives | Status | Completion date | Personal Comments |
+|---|---|---|---|---|---|
+| 13 | [Model Context Protocol](https://modelcontextprotocol.io/) | MCP clients, servers, tools and resources | ⬜ | — | — |
+| 14 | [Claude Agent SDK](https://docs.anthropic.com/en/docs/claude-code/sdk) | Agent execution, tools, permissions and subagents | ⬜ | — | — |
 
 ## E. Evaluation & Production Engineering
 
-| # | Course / Resource | Learning objectives | Status | Completion date |
-|---|---|---|---|---|
-| 15 | [Evaluating AI Agents – DeepLearning.AI](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) | Agent evaluation, tracing and reliability | ⬜ | — |
-| 16 | [LangSmith Documentation](https://docs.smith.langchain.com/) | Observability, tracing, debugging and evaluation | ⬜ | — |
-| 17 | [Building Effective Agents – Anthropic](https://www.anthropic.com/research/building-effective-agents) | Agent architecture, workflows and design patterns | ⬜ | — |
+| # | Course / Resource | Learning objectives | Status | Completion date | Personal Comments |
+|---|---|---|---|---|---|
+| 15 | [Evaluating AI Agents – DeepLearning.AI](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) | Agent evaluation, tracing and reliability | ⬜ | — | — |
+| 16 | [LangSmith Documentation](https://docs.smith.langchain.com/) | Observability, tracing, debugging and evaluation | ⬜ | — | — |
+| 17 | [Building Effective Agents – Anthropic](https://www.anthropic.com/research/building-effective-agents) | Agent architecture, workflows and design patterns | ⬜ | — | — |
 
 ---
 
-# 2. Project Implementation Roadmap
+# 2. Research Papers & Publications
+
+**Objective:** Maintain a collection of research papers, technical publications and relevant articles reviewed during the learning period. Record personal observations, useful concepts and practical takeaways from each publication.
+
+| # | Paper / Publication | Authors / Year | Publication Link | Personal Comments |
+|---|---|---|---|---|
+| 1 | Attention Is All You Need | Vaswani et al., 2017 | [Read Paper](https://arxiv.org/abs/1706.03762) | Fundamental paper for understanding the Transformer architecture |
+| 2 | Building Effective Agents | Anthropic, 2024 | [Read Article](https://www.anthropic.com/research/building-effective-agents) | Useful insights into agent architecture and workflow design |
+| 3 | Add paper title | — | Add publication link | Add personal observations and takeaways |
+| 4 | Add paper title | — | Add publication link | Add personal observations and takeaways |
+
+**What to capture in personal comments:**
+- Was the paper helpful or not particularly useful?
+- What were the most interesting or important concepts?
+- What new ideas or technical approaches did I learn?
+- Can the proposed approach be applied to my projects?
+- What are the limitations or weaknesses of the proposed method?
+- Is this paper worth revisiting or implementing?
+
+---
+
+# 3. Project Implementation Roadmap
 
 The projects are organized progressively, from fundamental LLM harness development to advanced multi-agent systems and a practical consumer-facing application.
 
@@ -86,7 +107,7 @@ The projects are organized progressively, from fundamental LLM harness developme
 
 ---
 
-# 3. Technical Competencies
+# 4. Technical Competencies
 
 | Technical area | Expected competency |
 |---|---|
@@ -103,7 +124,7 @@ The projects are organized progressively, from fundamental LLM harness developme
 
 ---
 
-# 4. Weekly Learning & Implementation Progress
+# 5. Weekly Learning & Implementation Progress
 
 | Week | Learning focus | Implementation milestone | Status |
 |---|---|---|---|
@@ -117,9 +138,9 @@ The projects are organized progressively, from fundamental LLM harness developme
 
 ---
 
-# 5. Main GitHub Repository Structure
+# 6. Main GitHub Repository Structure
 
-All learning resources, project implementations and documentation will be maintained in one main repository.
+All learning resources, research notes, project implementations and documentation will be maintained in one main repository.
 
 ```text
 llm-agent-harness-learning/
@@ -129,6 +150,7 @@ llm-agent-harness-learning/
 ├── learning-roadmap/
 │   ├── courses.md
 │   ├── technical-notes.md
+│   ├── research-papers.md
 │   └── weekly-progress.md
 │
 ├── projects/
@@ -157,11 +179,12 @@ llm-agent-harness-learning/
 
 ---
 
-# 6. Overall Progress
+# 7. Overall Progress
 
 | Category | Total | Completed |
 |---|---:|---:|
 | Learning resources | 17 | 0 |
+| Research papers | 2 initial examples | 0 reviewed |
 | Core engineering projects | 3 | 0 |
 | Hobby application projects | 1 | 0 |
 
