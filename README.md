@@ -16,10 +16,12 @@
 
 | # | Course / Resource | Learning objectives | Status | Completion date | Personal Comments |
 |---|---|---|---|---|---|
-| 1 | [Claude Platform 101](https://anthropic.skilljar.com/) | LLM APIs, tool calling, agent loops and context management | ✅ | 11.12.2026 | its helpful to build agent using claude sdk, short lecture |
-| 2 | [Agentic AI – Andrew Ng](https://www.deeplearning.ai/courses/agentic-ai/) | Reflection, planning, tool use and multi-agent systems | ⬜ | — | — |
-| 3 | [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/) | Agent fundamentals, tools and frameworks | ⬜ | — | — |
-| 4 | [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) | Agents, handoffs, tools, guardrails and orchestration | ⬜ | — | — |
+| 1 | [Claude code 101](https://youtu.be/fl1DSmwQKKY?si=01XV9JFb2VnTxG7X) | calude code use | ✅ | 11.12.2026 | its basic of how calude could be used |
+| 2| [what is agent harness enginering](https://youtu.be/IqQFaj3oO0Q?si=e7EMMrN4HQMfAT2A) | Easy explanation | ✅ | 11.12.2026 | layman defination of what is agent harnessing |
+| 3 | [Claude Platform 101](https://anthropic.skilljar.com/) | LLM APIs, tool calling, agent loops and context management | ✅ | 11.12.2026 | its helpful to build agent using claude sdk, short lecture |
+| 4 | [Agentic AI – Andrew Ng](https://www.deeplearning.ai/courses/agentic-ai/) | Reflection, planning, tool use and multi-agent systems | ⬜ | — | — |
+| 5 | [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/) | Agent fundamentals, tools and frameworks | ⬜ | — | — |
+| 6 | [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) | Agents, handoffs, tools, guardrails and orchestration | ⬜ | — | — |
 
 ## B. Modern Agent Harness Engineering
 
